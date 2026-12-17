@@ -35,27 +35,20 @@ Working with model serving, inference optimization, containerization, deployment
 
 ## Selected Projects
 
-### 1. CreditLens — Alternative Credit Intelligence Platform
+### 1. ClinAudit AI — Hallucination Detection for Clinical Notes
 
-Repository: [CreditLens](https://github.com/saamiabdulsamad1234/creditlens)
+Repository: [ClinAudit-Ai](https://github.com/saamiabdulsamad1234/ClinAudit-Ai)
 
-An alternative credit intelligence project exploring how economic, housing, employment, and small-business lending data can be combined to understand local financial conditions across Chicago ZIP codes.
+A claim-level auditor that checks AI-generated clinical notes against the source record, sentence by sentence, and flags what the record **contradicts** or **does not support**, citing the source sentence that shows why.
 
-The objective is to build a data pipeline that integrates multiple public and economic data sources into a structured analytical platform.
+**Key technical components**
+- Sentence-level claim extraction and verification
+- Detection of contradicted values (labs, doses), negations and medication status
+- Flags unsupported claims stated as fact when the source only lists them as possible
+- Evaluated on ACI-Bench, with false-alarm checks on real conversational sources
+- CLI, Docker and GitHub Actions CI with a tested codebase
 
-**Data sources and engineering components**
-- SBA loan data
-- Bureau of Labor Statistics employment data
-- Zillow housing index
-- FRED economic indicators
-- Kafka-based ingestion
-- PySpark data processing
-- Delta Lake storage
-- Snowflake data warehousing
-- dbt transformations
-- Apache Airflow orchestration
-
-**Technology:** Python · SQL · Kafka · PySpark · Delta Lake · Snowflake · dbt · Airflow
+**Technology:** Python · NLP · NLI · LLM Evaluation · Docker · GitHub Actions
 
 ### 2. Sepsis-Sentinel — Clinical Machine Learning & Evidence Retrieval
 
@@ -78,7 +71,7 @@ The project combines temporal feature engineering, imbalanced classification, pr
 
 ### 3. FinSight MCP — Financial Intelligence & Agentic AI
 
-Repository: [FinSight MCP](https://github.com/saamiabdulsamad1234)
+Repository: [FinSight MCP](https://github.com/saamiabdulsamad1234/finsight-mcp)
 
 An agentic financial intelligence project exploring how specialized tools and MCP servers can work together to retrieve information, coordinate tasks, and support structured financial analysis.
 
@@ -90,7 +83,7 @@ An agentic financial intelligence project exploring how specialized tools and MC
 - Vector database integration
 - API development and deployment
 
-**Technology:** Python · LangGraph · MCP · FastAPI · Qdrant · Redis · AWS App Runner
+**Technology:** Python · LangGraph · MCP · FastAPI · ChromaDB · Redis · Streamlit
 
 ---
 
@@ -169,7 +162,7 @@ DePaul University · Chicago, Illinois
 
 ## Connect With Me
 
-- **GitHub:** https://github.com/SaamiabdulSamad
+- **GitHub:** https://github.com/saamiabdulsamad1234
 - **LinkedIn:** [Add your LinkedIn URL]
 - **Email:** saami@myjobitmail.com
 - **Location:** Chicago, Illinois · Open to Relocation
